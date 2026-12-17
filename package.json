@@ -1,0 +1,24 @@
+{
+  "name": "pig-boy-pet",
+  "productName": "PigBoyPet",
+  "version": "1.7.11",
+  "description": "小猪男孩透明悬浮桌宠（全局键鼠离线版）",
+  "main": "main.js",
+  "author": "PigBoyPet",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "pack": "node scripts/build.js win",
+    "pack:mac:arm64": "node scripts/build.js mac-arm64",
+    "pack:mac:x64": "node scripts/build.js mac-x64",
+    "pack:win7": "node scripts/build.js win7",
+    "install:mac": "bash scripts/install-macos.sh"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.3.6",
+    "electron": "^45.6.0"
+  },
+  "dependencies": {
+    "uiohook-napi": "^1.5.5"
+  }
+}
